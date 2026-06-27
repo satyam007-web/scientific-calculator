@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scientific Calculator with History</title>
+
+    <link rel="stylesheet" href="projects.css" />
+  </head>
+  <body>
+    
+<div class="container-wrapper">
+
+    <div class="top-bar">
+        <button class="team-trigger-btn" onclick="toggleTeamModal(true)">
+            👥 Our Team
+        </button>
+    </div>
+
+    <div class="container">
+      <div class="calculator">
+        <div class="display-container">
+          <div id="expression" aria-live="polite"></div>
+          <div id="result" aria-live="polite">0</div>
+        </div>
+
+        <div class="buttons">
+          <button class="func" onclick="clearAll()">AC</button>
+          <button class="func" onclick="deleteLast()">DEL</button>
+          <button class="func" onclick="input('(')">(</button>
+          <button class="func" onclick="input(')')">)</button>
+          <button class="op" onclick="input('/')">/</button>
+
+          <button class="func" onclick="inputFunc('sin')">sin</button>
+          <button class="num" onclick="input('7')">7</button>
+          <button class="num" onclick="input('8')">8</button>
+          <button class="num" onclick="input('9')">9</button>
+          <button class="op" onclick="input('*')">*</button>
+
+          <button class="func" onclick="inputFunc('cos')">cos</button>
+          <button class="num" onclick="input('4')">4</button>
+          <button class="num" onclick="input('5')">5</button>
+          <button class="num" onclick="input('6')">6</button>
+          <button class="op" onclick="input('-')">-</button>
+
+          <button class="func" onclick="inputFunc('tan')">tan</button>
+          <button class="num" onclick="input('1')">1</button>
+          <button class="num" onclick="input('2')">2</button>
+          <button class="num" onclick="input('3')">3</button>
+          <button class="op" onclick="input('+')">+</button>
+
+          <button class="func" onclick="inputFunc('log')">log</button>
+          <button class="func" onclick="inputFunc('ln')">ln</button>
+          <button class="num" onclick="input('0')">0</button>
+          <button class="num" onclick="input('.')">.</button>
+          <button class="op" onclick="calculate()">=</button>
+
+          <button class="func" onclick="inputFunc('sqrt')">√</button>
+          <button class="func" onclick="input('**')">xʸ</button>
+          <button class="func double" onclick="input(Math.PI)">π</button>
+          <button class="func" onclick="input(Math.E)">e</button>
+        </div>
+      </div>
+
+      <div class="history-panel">
+        <h3>
+          <span>History</span>
+          <button class="clear-history" onclick="clearHistory()">Clear</button>
+        </h3>
+        <div class="history-list" id="historyList"></div>
+      </div>
+    </div>
+
+</div>
+
+    
+
+    <!-- Team Modal Pop-up -->
+<div class="modal-overlay" id="teamModal">
+    <div class="modal-card">
+        <button class="close-modal-btn" onclick="toggleTeamModal(false)">&times;</button>
+        <h2 class="modal-title">🚀 Team Profile</h2>
+        <div class="info-section">
+            <span class="section-label">Team Name</span>
+            <div class="section-value">Alpha Coders</div>
+        </div>
+        <div class="info-section">
+            <span class="section-label">Project Name</span>
+            <div class="section-value">Scientific Calculator</div>
+        </div>
+        <div class="info-section">
+            <span class="section-label">Team Members</span>
+            <ul class="member-list">
+                <li>Satyam Kumar</li>
+                <li>Shreyash Koshta</li>
+                <li>Ronak Kumar</li>
+                <li>Afraa Chauhan</li>
+                
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+    <script src="projects.js" defer></script>
+  </body>
+</html>
